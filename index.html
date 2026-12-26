@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="es" data-lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Juan Felipe Gómez Castillo | Desarrollador web PHP, JavaScript y MySQL</title>
+  <meta name="description" content="Portafolio de Juan Felipe Gómez Castillo: desarrollador web (PHP, JavaScript, MySQL), instructor de software y electrónica, y tecnólogo en electrónica. Disponible para trabajo remoto.">
+  <meta name="author" content="Juan Felipe Gómez Castillo">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Juan Felipe Gómez Castillo, desarrollador web">
+  <meta property="og:description" content="Desarrollo web con PHP, JavaScript y MySQL, con base en electrónica y experiencia como instructor. Disponible para trabajo remoto.">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:locale:alternate" content="en_US">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      var lang = 'es';
+      try {
+        var q = new URLSearchParams(window.location.search).get('lang');
+        var saved = localStorage.getItem('lang');
+        var nav = (navigator.languages && navigator.languages[0]) || navigator.language || '';
+        if (q === 'es' || q === 'en') lang = q;
+        else if (saved === 'es' || saved === 'en') lang = saved;
+        else if (/^en\b/i.test(nav)) lang = 'en';
+      } catch (e) {}
+      document.documentElement.setAttribute('data-lang', lang);
+      document.documentElement.lang = lang;
+    })();
+  </script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main"><span data-l="es">Saltar al contenido</span><span data-l="en" lang="en">Skip to content</span></a>
+
+  <header class="wrap topbar">
+    <a class="brand" href="#top">Juan Felipe Gómez</a>
+    <nav class="nav">
+      <ul class="nav-links">
+        <li><a href="#habilidades"><span data-l="es">Habilidades</span><span data-l="en" lang="en">Skills</span></a></li>
+        <li><a href="#proyectos"><span data-l="es">Proyectos</span><span data-l="en" lang="en">Projects</span></a></li>
+        <li><a href="#experiencia"><span data-l="es">Experiencia</span><span data-l="en" lang="en">Experience</span></a></li>
+        <li><a href="#contacto"><span data-l="es">Contacto</span><span data-l="en" lang="en">Contact</span></a></li>
+      </ul>
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button type="button" data-set-lang="es" aria-pressed="true" aria-label="Español">ES</button>
+        <button type="button" data-set-lang="en" aria-pressed="false" aria-label="English" lang="en">EN</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="wrap hero" id="top" aria-labelledby="name">
+      <div class="sheet">
+        <div class="zones zones-top" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span></div>
+        <div class="zones zones-side" aria-hidden="true"><span>A</span><span>B</span><span>C</span></div>
+
+        <div class="sheet-inner">
+          <div class="titleblock">
+            <div class="tb-name">
+              <span class="tb-cap"><span data-l="es">Nombre</span><span data-l="en" lang="en">Name</span></span>
+              <h1 id="name">Juan Felipe Gómez Castillo</h1>
+            </div>
+            <dl class="tb-grid">
+              <div class="tb-cell">
+                <dt><span data-l="es">Perfil</span><span data-l="en" lang="en">Role</span></dt>
+                <dd><span data-l="es"><strong>Desarrollador web</strong>PHP, JavaScript y MySQL</span><span data-l="en" lang="en"><strong>Web developer</strong>PHP, JavaScript and MySQL</span></dd>
+              </div>
+              <div class="tb-cell">
+                <dt><span data-l="es">Ubicación</span><span data-l="en" lang="en">Location</span></dt>
+                <dd><span data-l="es"><strong>Tuluá, Colombia</strong>Remoto, UTC−5</span><span data-l="en" lang="en"><strong>Tuluá, Colombia</strong>Remote, UTC−5</span></dd>
+              </div>
+              <div class="tb-cell">
+                <dt><span data-l="es">Idiomas</span><span data-l="en" lang="en">Languages</span></dt>
+                <dd><span data-l="es"><strong>Español nativo</strong>Inglés avanzado</span><span data-l="en" lang="en"><strong>Native Spanish</strong>Advanced English</span></dd>
+              </div>
+              <div class="tb-cell">
+                <dt><span data-l="es">Actualizado</span><span data-l="en" lang="en">Updated</span></dt>
+                <dd><span data-l="es"><strong>Diciembre de 2026</strong></span><span data-l="en" lang="en"><strong>December 2026</strong></span></dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="lead">
+            <p data-l="es">Desarrollo web con base en electrónica: escribo PHP y JavaScript, he instalado sistemas solares fotovoltaicos y enseño a programar.</p>
+            <p data-l="en" lang="en">Web development grounded in electronics: I write PHP and JavaScript, I’ve installed solar PV systems, and I teach programming.</p>
+          </div>
+
+          <div class="circuit-wrap">
+            <h2 class="visually-hidden"><span data-l="es">Mi recorrido, de la energía al software</span><span data-l="en" lang="en">My path, from power to software</span></h2>
+            <ol class="circuit">
+              <li class="node" style="--i:0">
+                <a href="#experiencia">
+                  <svg class="sym" viewBox="0 0 72 56" aria-hidden="true" focusable="false">
+                    <g class="sun">
+                      <circle cx="65" cy="7" r="3"/>
+                      <path d="M65 .5v2M65 11.5v2M58.5 7h2M69.5 7h2M60.4 2.4l1.42 1.42M69.6 2.4l-1.42 1.42M60.4 11.6l1.42-1.42M69.6 11.6l-1.42-1.42"/>
+                    </g>
+                    <rect class="hl" x="14" y="14" width="44" height="28"/>
+                    <path d="M28.7 14v28M43.3 14v28M14 28h44"/>
+                    <path class="pin-h" d="M58 28h14"/>
+                    <path class="pin-v" d="M36 42v14"/>
+                  </svg>
+                  <span class="ref" aria-hidden="true">PV1</span>
+                  <span class="node-name"><span data-l="es">Energía y electricidad</span><span data-l="en" lang="en">Power and electrical</span></span>
+                  <span class="node-sub"><span data-l="es">Solar fotovoltaica, puestas a tierra y domótica</span><span data-l="en" lang="en">Solar PV, grounding and home automation</span></span>
+                </a>
+              </li>
+              <li class="node" style="--i:1">
+                <a href="#habilidades">
+                  <svg class="sym" viewBox="0 0 72 56" aria-hidden="true" focusable="false">
+                    <rect class="hl" x="22" y="8" width="28" height="40"/>
+                    <circle class="dot" cx="27.5" cy="13.5" r="1.6"/>
+                    <path d="M15 16h7M15 28h7M15 40h7M50 16h7M50 28h7M50 40h7"/>
+                    <path class="pin-h" d="M0 28h15M57 28h15"/>
+                    <path class="pin-v" d="M36 0v8M36 48v8"/>
+                  </svg>
+                  <span class="ref" aria-hidden="true">U1</span>
+                  <span class="node-name"><span data-l="es">Electrónica e instrumentación</span><span data-l="en" lang="en">Electronics and instrumentation</span></span>
+                  <span class="node-sub"><span data-l="es">PLC, microcontroladores y calibración</span><span data-l="en" lang="en">PLCs, microcontrollers and calibration</span></span>
+                </a>
+              </li>
+              <li class="node" style="--i:2">
+                <a href="#proyectos">
+                  <svg class="sym" viewBox="0 0 72 56" aria-hidden="true" focusable="false">
+                    <rect class="hl" x="10" y="18" width="52" height="28" stroke="none"/>
+                    <rect x="10" y="10" width="52" height="36"/>
+                    <path d="M10 18h52"/>
+                    <path d="M27 25l-6 6 6 6M39 23l-6 16M45 25l6 6-6 6"/>
+                    <path class="pin-h" d="M0 28h10M62 28h10"/>
+                    <path class="pin-v" d="M36 0v10M36 46v10"/>
+                  </svg>
+                  <span class="ref" aria-hidden="true">DS1</span>
+                  <span class="node-name"><span data-l="es">Desarrollo web</span><span data-l="en" lang="en">Web development</span></span>
+                  <span class="node-sub"><span data-l="es">PHP, JavaScript y MySQL</span><span data-l="en" lang="en">PHP, JavaScript and MySQL</span></span>
+                </a>
+              </li>
+              <li class="node" style="--i:3">
+                <a href="#docencia">
+                  <svg class="sym" viewBox="0 0 72 56" aria-hidden="true" focusable="false">
+                    <path class="hl" d="M24 20L36 10v36L24 36z"/>
+                    <rect x="14" y="20" width="10" height="16"/>
+                    <path d="M44 20q5 8 0 16M51 14q9 14 0 28"/>
+                    <path class="pin-h" d="M0 28h14"/>
+                    <path class="pin-v" d="M36 0v10"/>
+                  </svg>
+                  <span class="ref" aria-hidden="true">LS1</span>
+                  <span class="node-name"><span data-l="es">Docencia</span><span data-l="en" lang="en">Teaching</span></span>
+                  <span class="node-sub"><span data-l="es">Software, informática y electricidad</span><span data-l="en" lang="en">Software, IT and electrical</span></span>
+                </a>
+              </li>
+            </ol>
+          </div>
+
+          <div class="cta">
+            <a class="btn btn-primary" href="mailto:p-goma@hotmail.com"><span data-l="es">Escribir un correo</span><span data-l="en" lang="en">Send me an email</span></a>
+            <a class="btn" href="https://github.com/GOMA-DEV"><span data-l="es">Ver mi GitHub</span><span data-l="en" lang="en">View my GitHub</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="perfil" aria-labelledby="perfil-t">
+      <div class="section-head">
+        <h2 id="perfil-t"><span data-l="es">Perfil</span><span data-l="en" lang="en">Profile</span></h2>
+      </div>
+      <div class="profile">
+        <div class="profile-text">
+          <p data-l="es">Soy técnico en desarrollo de software y programo en PHP, JavaScript y MySQL; también he trabajado con Java, SQL, Angular y Node.js. Además soy tecnólogo en electrónica de la Universidad del Valle.</p>
+          <p data-l="es">Mi experiencia de campo está en instrumentación industrial, mantenimiento de equipos automatizados y proyectos eléctricos y solares. Ahí aprendí a diagnosticar fallas con método, a documentar lo que hago y a explicar lo técnico con claridad, algo que hoy aplico como instructor de desarrollo de software, informática, electricidad y electrónica.</p>
+          <p data-l="es">Hablo inglés a nivel avanzado y aprendo rápido cualquier herramienta nueva.</p>
+          <p data-l="en" lang="en">I’m a software development technician who codes in PHP, JavaScript and MySQL, and I’ve also worked with Java, SQL, Angular and Node.js. I’m also an electronics technologist, trained at Universidad del Valle.</p>
+          <p data-l="en" lang="en">My field experience covers industrial instrumentation, maintenance of automated equipment, and electrical and solar projects. That work taught me to troubleshoot methodically, document what I do and explain technical topics clearly, which I now put to use as an instructor in software development, IT, electricity and electronics.</p>
+          <p data-l="en" lang="en">I speak advanced English and pick up new tools quickly.</p>
+        </div>
+        <div class="lists">
+          <div>
+            <h3><span data-l="es">Lo que aporto</span><span data-l="en" lang="en">What I bring</span></h3>
+            <ul class="ticks">
+              <li><span data-l="es">Desarrollo web con PHP, JavaScript y MySQL</span><span data-l="en" lang="en">Web development with PHP, JavaScript and MySQL</span></li>
+              <li><span data-l="es">Inglés avanzado: soporte bilingüe y traducción técnica</span><span data-l="en" lang="en">Advanced English: bilingual support and technical translation</span></li>
+              <li><span data-l="es">Experiencia enseñando tecnología a grupos</span><span data-l="en" lang="en">Experience teaching technology to groups</span></li>
+              <li><span data-l="es">Trabajo de campo en electricidad y electrónica desde 2017</span><span data-l="en" lang="en">Hands-on electrical and electronics work since 2017</span></li>
+              <li><span data-l="es">Disponible para trabajo remoto desde Colombia</span><span data-l="en" lang="en">Available for remote work from Colombia</span></li>
+            </ul>
+          </div>
+          <div>
+            <h3><span data-l="es">Dónde encajo</span><span data-l="en" lang="en">Where I fit</span></h3>
+            <ul class="ticks">
+              <li><span data-l="es">Desarrollo y mantenimiento de sitios y aplicaciones web</span><span data-l="en" lang="en">Building and maintaining websites and web apps</span></li>
+              <li><span data-l="es">Soporte técnico en español e inglés</span><span data-l="en" lang="en">Technical support in Spanish and English</span></li>
+              <li><span data-l="es">Capacitación de equipos y documentación técnica</span><span data-l="en" lang="en">Team training and technical documentation</span></li>
+              <li><span data-l="es">Proyectos que unen software, electrónica y energía</span><span data-l="en" lang="en">Projects that combine software, electronics and energy</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="habilidades" aria-labelledby="habilidades-t">
+      <div class="section-head">
+        <h2 id="habilidades-t"><span data-l="es">Habilidades</span><span data-l="en" lang="en">Skills</span></h2>
+      </div>
+      <table class="spec">
+        <caption class="visually-hidden"><span data-l="es">Habilidades por área</span><span data-l="en" lang="en">Skills by area</span></caption>
+        <thead>
+          <tr>
+            <th scope="col"><span data-l="es">Área</span><span data-l="en" lang="en">Area</span></th>
+            <th scope="col"><span data-l="es">Tecnologías y conocimientos</span><span data-l="en" lang="en">Technologies and know-how</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row"><span data-l="es">Desarrollo backend</span><span data-l="en" lang="en">Back end</span></th>
+            <td><span data-l="es">PHP, Java, Node.js con Express</span><span data-l="en" lang="en">PHP, Java, Node.js with Express</span></td>
+          </tr>
+          <tr>
+            <th scope="row"><span data-l="es">Desarrollo frontend</span><span data-l="en" lang="en">Front end</span></th>
+            <td>JavaScript, HTML, CSS, Angular, Tailwind CSS</td>
+          </tr>
+          <tr>
+            <th scope="row"><span data-l="es">Bases de datos</span><span data-l="en" lang="en">Databases</span></th>
+            <td>MySQL, SQL, MongoDB</td>
+          </tr>
+          <tr>
+            <th scope="row"><span data-l="es">Herramientas</span><span data-l="en" lang="en">Tools</span></th>
+            <td>Git, GitHub, SAP, Microsoft Excel, Word, PowerPoint</td>
+          </tr>
+          <tr>
+            <th scope="row"><span data-l="es">Electrónica</span><span data-l="en" lang="en">Electronics</span></th>
+            <td><span data-l="es">Microcontroladores, PLC, instrumentación industrial, calibración, cableado estructurado</span><span data-l="en" lang="en">Microcontrollers, PLCs, industrial instrumentation, calibration, structured cabling</span></td>
+          </tr>
+          <tr>
+            <th scope="row"><span data-l="es">Instalaciones eléctricas</span><span data-l="en" lang="en">Electrical installations</span></th>
+            <td><span data-l="es">Energía solar fotovoltaica, acometidas de 220 y 440 VAC, mallas de puesta a tierra, domótica, CCTV y alarmas</span><span data-l="en" lang="en">Solar PV, 220 and 440 VAC service connections, grounding grids, home automation, CCTV and alarms</span></td>
+          </tr>
+          <tr>
+            <th scope="row"><span data-l="es">Idiomas</span><span data-l="en" lang="en">Languages</span></th>
+            <td><span data-l="es">Español nativo, inglés avanzado</span><span data-l="en" lang="en">Native Spanish, advanced English</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="wrap section" id="proyectos" aria-labelledby="proyectos-t">
+      <div class="section-head">
+        <h2 id="proyectos-t"><span data-l="es">Proyectos</span><span data-l="en" lang="en">Projects</span></h2>
+      </div>
+      <ul class="projects">
+        <li class="project">
+          <div>
+            <h3><span data-l="es">App de gestión de usuarios</span><span data-l="en" lang="en">User management app</span></h3>
+            <p class="tech">Angular, Angular Material, Tailwind CSS, Node.js, Express, MongoDB</p>
+          </div>
+          <div class="project-body">
+            <p data-l="es">Aplicación CRUD con interfaz en Angular y una API REST en Node.js y Express para crear, listar, editar y eliminar usuarios guardados en MongoDB.</p>
+            <p data-l="en" lang="en">CRUD app with an Angular interface and a Node.js/Express REST API to create, list, edit and delete users stored in MongoDB.</p>
+            <ul class="links">
+              <li><a href="https://github.com/GOMA-DEV/angularSENA"><span data-l="es">Código de la app</span><span data-l="en" lang="en">App code</span></a></li>
+              <li><a href="https://github.com/GOMA-DEV/backend"><span data-l="es">Código de la API</span><span data-l="en" lang="en">API code</span></a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="project">
+          <div>
+            <h3><span data-l="es">Proyectos eléctricos y solares</span><span data-l="en" lang="en">Electrical and solar projects</span></h3>
+            <p class="tech">SISOMA Ingeniería S.A.S., 2018 – <span data-l="es">hoy</span><span data-l="en" lang="en">today</span></p>
+          </div>
+          <div class="project-body">
+            <p data-l="es">Sistemas de energía solar fotovoltaica, automatización de invernaderos y diseño e instalación de mallas de puesta a tierra para obras de construcción.</p>
+            <p data-l="en" lang="en">Solar PV systems, greenhouse automation, and grounding grid design and installation for construction projects.</p>
+          </div>
+        </li>
+        <li class="project">
+          <div>
+            <h3><span data-l="es">Material de clase en GitHub</span><span data-l="en" lang="en">Class material on GitHub</span></h3>
+            <p class="tech">Git, GitHub, HTML, CSS</p>
+          </div>
+          <div class="project-body">
+            <p data-l="es">Repositorios que uso en clase para que los aprendices practiquen Git y GitHub y publiquen sus primeras páginas en HTML y CSS.</p>
+            <p data-l="en" lang="en">Repositories I use in class so apprentices can practice Git and GitHub and publish their first HTML and CSS pages.</p>
+            <ul class="links">
+              <li><a href="https://github.com/GOMA-DEV?tab=repositories"><span data-l="es">Ver repositorios</span><span data-l="en" lang="en">See repositories</span></a></li>
+            </ul>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="wrap section" id="experiencia" aria-labelledby="experiencia-t">
+      <div class="section-head">
+        <h2 id="experiencia-t"><span data-l="es">Experiencia</span><span data-l="en" lang="en">Experience</span></h2>
+      </div>
+      <ol class="jobs">
+        <li class="job">
+          <p class="period"><span data-l="es">Actualidad</span><span data-l="en" lang="en">Present</span></p>
+          <div>
+            <h3><span data-l="es">Instructor de desarrollo de software, informática, electricidad y electrónica</span><span data-l="en" lang="en">Instructor in software development, IT, electricity and electronics</span></h3>
+            <p class="duty" data-l="es">Formo aprendices en programación, informática, electricidad y electrónica con clases prácticas y repositorios en GitHub.</p>
+            <p class="duty" data-l="en" lang="en">I train apprentices in programming, IT, electricity and electronics through hands-on classes and GitHub repositories.</p>
+          </div>
+        </li>
+        <li class="job">
+          <p class="period"><span data-l="es">Ago 2018 – hoy</span><span data-l="en" lang="en">Aug 2018 – today</span></p>
+          <div>
+            <h3><span data-l="es">Profesional en electricidad y electrónica</span><span data-l="en" lang="en">Electrical and electronics specialist</span></h3>
+            <p class="org">SISOMA Ingeniería S.A.S.</p>
+            <p class="duty" data-l="es">Lidero y ejecuto los proyectos eléctricos de la constructora: acometidas de 220 y 440 VAC, diseño e instalación de mallas de puesta a tierra, energía solar fotovoltaica, automatización de invernaderos, instalaciones domiciliarias, CCTV y domótica.</p>
+            <p class="duty" data-l="en" lang="en">I lead and carry out the construction company’s electrical projects: 220 and 440 VAC service connections, grounding grid design and installation, solar PV, greenhouse automation, residential wiring, CCTV and home automation.</p>
+          </div>
+        </li>
+        <li class="job">
+          <p class="period"><span data-l="es">Jun – ago 2019</span><span data-l="en" lang="en">Jun – Aug 2019</span></p>
+          <div>
+            <h3><span data-l="es">Representante de servicios</span><span data-l="en" lang="en">Service representative</span></h3>
+            <p class="org">Diebold Nixdorf</p>
+            <p class="duty" data-l="es">Mantenimiento preventivo y correctivo de cajeros automáticos: cambio de módulos electrónicos, diagnóstico por software, ajuste de piezas y calibración de alarmas y sensores magnéticos.</p>
+            <p class="duty" data-l="en" lang="en">Preventive and corrective maintenance of ATMs: electronic module replacement, software diagnostics, mechanical adjustments, and calibration of alarms and magnetic sensors.</p>
+          </div>
+        </li>
+        <li class="job">
+          <p class="period"><span data-l="es">Oct – nov 2018</span><span data-l="en" lang="en">Oct – Nov 2018</span></p>
+          <div>
+            <h3><span data-l="es">Instrumentista</span><span data-l="en" lang="en">Instrumentation technician</span></h3>
+            <p class="org">Tecniservicios</p>
+            <p class="duty" data-l="es">Mantenimiento preventivo y correctivo en la planta del Ingenio San Carlos, en Tuluá, y montaje y cableado de nuevos instrumentos para la caldera.</p>
+            <p class="duty" data-l="en" lang="en">Preventive and corrective maintenance at the Ingenio San Carlos sugar mill in Tuluá, plus installing and wiring new instruments for the boiler.</p>
+          </div>
+        </li>
+        <li class="job">
+          <p class="period"><span data-l="es">Ago 2017 – feb 2018</span><span data-l="en" lang="en">Aug 2017 – Feb 2018</span></p>
+          <div>
+            <h3><span data-l="es">Instrumentista</span><span data-l="en" lang="en">Instrumentation technician</span></h3>
+            <p class="org">Riopaila Castilla</p>
+            <p class="duty" data-l="es">Mantenimiento preventivo y correctivo de equipos automatizados, calibración de instrumentos electrónicos y traducción de manuales técnicos.</p>
+            <p class="duty" data-l="en" lang="en">Preventive and corrective maintenance of automated equipment, calibration of electronic instruments, and translation of technical manuals.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <div class="wrap split">
+      <section class="section" id="docencia" aria-labelledby="docencia-t">
+        <div class="section-head">
+          <h2 id="docencia-t"><span data-l="es">Docencia</span><span data-l="en" lang="en">Teaching</span></h2>
+        </div>
+        <p class="teach-text" data-l="es">Enseño desarrollo de software, informática, electricidad y electrónica con clases prácticas. Mis aprendices trabajan con Git y GitHub desde las primeras sesiones.</p>
+        <p class="teach-text" data-l="en" lang="en">I teach software development, IT, electricity and electronics through hands-on classes. My apprentices work with Git and GitHub from the first sessions.</p>
+        <ul class="ticks topics">
+          <li><span data-l="es">Fundamentos de programación</span><span data-l="en" lang="en">Programming fundamentals</span></li>
+          <li><span data-l="es">HTML, CSS y JavaScript</span><span data-l="en" lang="en">HTML, CSS and JavaScript</span></li>
+          <li><span data-l="es">Git y GitHub</span><span data-l="en" lang="en">Git and GitHub</span></li>
+          <li><span data-l="es">Informática</span><span data-l="en" lang="en">IT fundamentals</span></li>
+          <li><span data-l="es">Electricidad y electrónica</span><span data-l="en" lang="en">Electricity and electronics</span></li>
+        </ul>
+      </section>
+
+      <section class="section" id="formacion" aria-labelledby="formacion-t">
+        <div class="section-head">
+          <h2 id="formacion-t"><span data-l="es">Formación</span><span data-l="en" lang="en">Education</span></h2>
+        </div>
+        <ul class="edu">
+          <li>
+            <h3><span data-l="es">Tecnología en Electrónica</span><span data-l="en" lang="en">Electronics Technology</span></h3>
+            <p>Universidad del Valle, 2014 – 2017</p>
+          </li>
+          <li>
+            <h3><span data-l="es">Técnico en Desarrollo de Software</span><span data-l="en" lang="en">Software Development Technician</span></h3>
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="wrap section" id="contacto" aria-labelledby="contacto-t">
+      <div class="section-head">
+        <h2 id="contacto-t"><span data-l="es">Contacto</span><span data-l="en" lang="en">Contact</span></h2>
+      </div>
+      <p class="contact-lead" data-l="es">¿Tienes una vacante remota o un proyecto? Escríbeme en español o en inglés.</p>
+      <p class="contact-lead" data-l="en" lang="en">Have a remote role or a project in mind? Write to me in English or Spanish.</p>
+      <a class="mail" href="mailto:p-goma@hotmail.com">p-goma@hotmail.com</a>
+      <dl class="contact-list">
+        <dt>GitHub</dt>
+        <dd><a href="https://github.com/GOMA-DEV">github.com/GOMA-DEV</a></dd>
+        <dt><span data-l="es">Ubicación</span><span data-l="en" lang="en">Location</span></dt>
+        <dd>Tuluá, Valle del Cauca, Colombia (UTC−5)</dd>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <div class="footer-in">
+      <p>© <span data-year>2026</span> Juan Felipe Gómez Castillo</p>
+      <p><a href="https://github.com/GOMA-DEV/portafolio"><span data-l="es">Código fuente en GitHub</span><span data-l="en" lang="en">Source code on GitHub</span></a></p>
+    </div>
+  </footer>
+</body>
+</html>
