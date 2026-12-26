@@ -179,24 +179,24 @@
 
       <article class="case">
         <div class="case-meta">
-          <h3><span data-l="es">API REST de gestión de usuarios</span><span data-l="en" lang="en">User management REST API</span></h3>
-          <p class="stack">Node.js, Express, MongoDB, Angular, Angular Material, Tailwind CSS</p>
+          <h3><span data-l="es">Gestión de usuarios: CRUD completo</span><span data-l="en" lang="en">User management: a complete CRUD app</span></h3>
+          <p class="stack">Angular, Angular Material, Tailwind CSS, Node.js, Express, MongoDB</p>
           <ul class="links">
-            <li><a href="https://github.com/GOMA-DEV/backend"><span data-l="es">Código de la API</span><span data-l="en" lang="en">API code</span></a></li>
-            <li><a href="https://github.com/GOMA-DEV/angularSENA"><span data-l="es">Código de la interfaz</span><span data-l="en" lang="en">Interface code</span></a></li>
+            <li><a href="https://gestion-usuarios-jfg.vercel.app/"><span data-l="es">Ver la demo</span><span data-l="en" lang="en">See the live demo</span></a></li>
+            <li><a href="https://github.com/GOMA-DEV/angularSENA"><span data-l="es">Ver el código</span><span data-l="en" lang="en">See the code</span></a></li>
           </ul>
         </div>
         <div class="case-body">
-          <p data-l="es">API REST en Node.js y Express con las cinco rutas de un CRUD sobre MongoDB: listar, consultar, crear, actualizar y eliminar usuarios. La interfaz en Angular que la consume está en desarrollo.</p>
-          <p data-l="en" lang="en">A Node.js and Express REST API with the five CRUD routes over MongoDB: list, get, create, update and delete users. The Angular interface that consumes it is still in progress.</p>
+          <p data-l="es">Aplicación de punta a punta: una interfaz en Angular para listar, buscar, crear, editar y eliminar usuarios, y una API REST en Express que valida cada dato y trabaja con MongoDB. Tiene pruebas unitarias y está publicada en Vercel, con la API como función serverless. La demo guarda en memoria, así que sus datos se reinician.</p>
+          <p data-l="en" lang="en">An end-to-end app: an Angular interface to list, search, create, edit and delete users, and an Express REST API that validates every field and works with MongoDB. It has unit tests and runs on Vercel, with the API as a serverless function. The demo stores data in memory, so it resets from time to time.</p>
           <table class="endpoints">
             <caption class="visually-hidden"><span data-l="es">Rutas de la API</span><span data-l="en" lang="en">API routes</span></caption>
             <tbody>
-              <tr><td><code class="verb get">GET</code></td><td><code>/users</code></td><td><span data-l="es">Listar usuarios</span><span data-l="en" lang="en">List users</span></td></tr>
-              <tr><td><code class="verb get">GET</code></td><td><code>/users/:id</code></td><td><span data-l="es">Consultar uno</span><span data-l="en" lang="en">Get one</span></td></tr>
-              <tr><td><code class="verb post">POST</code></td><td><code>/users</code></td><td><span data-l="es">Crear</span><span data-l="en" lang="en">Create</span></td></tr>
-              <tr><td><code class="verb put">PUT</code></td><td><code>/users/:id</code></td><td><span data-l="es">Actualizar</span><span data-l="en" lang="en">Update</span></td></tr>
-              <tr><td><code class="verb delete">DELETE</code></td><td><code>/users/:id</code></td><td><span data-l="es">Eliminar</span><span data-l="en" lang="en">Delete</span></td></tr>
+              <tr><td><code class="verb get">GET</code></td><td><code>/api/users</code></td><td><span data-l="es">Listar usuarios</span><span data-l="en" lang="en">List users</span></td></tr>
+              <tr><td><code class="verb get">GET</code></td><td><code>/api/users/:id</code></td><td><span data-l="es">Consultar uno</span><span data-l="en" lang="en">Get one</span></td></tr>
+              <tr><td><code class="verb post">POST</code></td><td><code>/api/users</code></td><td><span data-l="es">Crear</span><span data-l="en" lang="en">Create</span></td></tr>
+              <tr><td><code class="verb put">PUT</code></td><td><code>/api/users/:id</code></td><td><span data-l="es">Actualizar</span><span data-l="en" lang="en">Update</span></td></tr>
+              <tr><td><code class="verb delete">DELETE</code></td><td><code>/api/users/:id</code></td><td><span data-l="es">Eliminar</span><span data-l="en" lang="en">Delete</span></td></tr>
             </tbody>
           </table>
         </div>
