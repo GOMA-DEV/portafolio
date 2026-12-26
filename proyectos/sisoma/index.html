@@ -1,0 +1,509 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SISOMA Ingeniería S.A.S. | Una opción integral</title>
+  <meta name="description" content="SISOMA Ingeniería S.A.S., de Tuluá, Valle del Cauca: instalaciones eléctricas, energía solar fotovoltaica, seguridad electrónica, automatización, seguridad industrial y proyectos de infraestructura.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#1c64b4">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap">
+  <style>
+    :root {
+      --azul: #1c64b4;
+      --azul-claro: #4c9be0;
+      --verde: #2f8f3a;
+      --verde-claro: #6cc04a;
+      --amarillo: #f2c200;
+      --tinta: #0d2340;
+      --texto: #2b3440;
+      --gris: #5d6878;
+      --panel: #f3f6f9;
+      --linea: #d8dee6;
+      --display: "Barlow Semi Condensed", "Arial Narrow", Arial, sans-serif;
+      --cuerpo: "Barlow", "Helvetica Neue", Arial, sans-serif;
+      --max: 74rem;
+      --margen: clamp(1rem, 4vw, 2.5rem);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+    body {
+      margin: 0;
+      background: #ffffff;
+      color: var(--texto);
+      font-family: var(--cuerpo);
+      font-size: 1.0625rem;
+      line-height: 1.6;
+    }
+
+    h1, h2, h3 {
+      margin: 0;
+      color: var(--tinta);
+      font-family: var(--display);
+      font-weight: 700;
+      line-height: 1.08;
+    }
+
+    p { margin: 0; }
+    ul, ol { margin: 0; padding: 0; list-style: none; }
+    a { color: var(--azul); text-underline-offset: 0.18em; }
+    :focus-visible { outline: 3px solid var(--azul); outline-offset: 3px; }
+
+    .wrap {
+      width: 100%;
+      max-width: var(--max);
+      margin-inline: auto;
+      padding-inline: var(--margen);
+    }
+
+    /* Franja con los colores del logo */
+    .franja {
+      display: flex;
+      height: 6px;
+    }
+    .franja span:nth-child(1) { flex: 5; background: var(--azul-claro); }
+    .franja span:nth-child(2) { flex: 3; background: var(--verde-claro); }
+    .franja span:nth-child(3) { flex: 2; background: var(--amarillo); }
+
+    /* Encabezado */
+    .top {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(255, 255, 255, 0.96);
+      border-bottom: 1px solid var(--linea);
+      backdrop-filter: saturate(1.2) blur(6px);
+    }
+
+    .top-in {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      padding-block: 0.6rem;
+    }
+
+    .logo { display: block; flex: none; }
+    .logo img { display: block; width: auto; height: 62px; }
+
+    .menu {
+      display: flex;
+      gap: 1.5rem;
+      margin-left: auto;
+    }
+
+    .menu a {
+      color: var(--tinta);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .menu a:hover { color: var(--azul); text-decoration: underline; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.8rem 1.2rem;
+      border: 2px solid transparent;
+      border-radius: 4px;
+      font-family: var(--display);
+      font-size: 1.05rem;
+      font-weight: 700;
+      line-height: 1;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .btn-amarillo { background: var(--amarillo); color: var(--tinta); }
+    .btn-amarillo:hover { background: #ffd43b; }
+    .btn-azul { background: var(--azul); color: #ffffff; }
+    .btn-azul:hover { background: #15508f; }
+    .btn-linea { border-color: var(--tinta); color: var(--tinta); }
+    .btn-linea:hover { background: var(--tinta); color: #ffffff; }
+    .top .btn { margin-left: 0.25rem; }
+
+    /* Portada */
+    .hero {
+      background: var(--panel);
+      border-bottom: 1px solid var(--linea);
+    }
+
+    .hero-in {
+      display: grid;
+      grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+      align-items: center;
+      gap: clamp(2rem, 5vw, 4.5rem);
+      padding-block: clamp(3rem, 7vw, 5.5rem);
+    }
+
+    .hero h1 {
+      max-width: 15ch;
+      font-size: clamp(2.6rem, 5.4vw, 4.4rem);
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+
+    .lead {
+      max-width: 52ch;
+      margin-top: 1.4rem;
+      font-size: 1.2rem;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 2rem;
+    }
+
+    .ficha {
+      padding: 1.6rem 1.75rem 1.4rem;
+      border: 1px solid var(--linea);
+      border-top: 6px solid var(--verde);
+      border-radius: 4px;
+      background: #ffffff;
+    }
+
+    .ficha h2 {
+      font-size: 1.35rem;
+    }
+
+    .ficha dl { margin: 1rem 0 0; }
+
+    .ficha dl div {
+      padding: 0.7rem 0;
+      border-top: 1px solid var(--linea);
+    }
+
+    .ficha dt {
+      color: var(--gris);
+      font-size: 0.875rem;
+      font-weight: 500;
+    }
+
+    .ficha dd {
+      margin: 0.1rem 0 0;
+      color: var(--tinta);
+      font-weight: 600;
+      line-height: 1.35;
+    }
+
+    /* Secciones */
+    .section { padding-block: clamp(3.5rem, 8vw, 6rem); }
+
+    .head {
+      display: grid;
+      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+      align-items: end;
+      gap: 1rem 3rem;
+      margin-bottom: clamp(2rem, 4vw, 3rem);
+    }
+
+    .head h2 { font-size: clamp(2.1rem, 4vw, 3rem); font-weight: 800; }
+    .head p { max-width: 54ch; color: var(--gris); font-size: 1.125rem; }
+
+    /* Servicios: placas con pictograma, como la señalización de una obra */
+    .placas {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--linea);
+      border-left: 1px solid var(--linea);
+    }
+
+    .placa {
+      padding: 1.75rem 1.6rem 2rem;
+      border-right: 1px solid var(--linea);
+      border-bottom: 1px solid var(--linea);
+    }
+
+    .picto {
+      display: grid;
+      place-items: center;
+      width: 3.5rem;
+      height: 3.5rem;
+      border-radius: 4px;
+    }
+
+    .picto svg { width: 2.25rem; height: 2.25rem; }
+    .placa-amarillo .picto { background: var(--amarillo); color: var(--tinta); }
+    .placa-verde .picto { background: var(--verde); color: #ffffff; }
+    .placa-azul .picto { background: var(--azul); color: #ffffff; }
+
+    .placa h3 {
+      margin-top: 1.2rem;
+      font-size: 1.45rem;
+    }
+
+    .placa p { margin-top: 0.5rem; }
+
+    /* Proceso */
+    .proceso { background: var(--panel); border-block: 1px solid var(--linea); }
+
+    .pasos {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 2rem clamp(1.5rem, 4vw, 3rem);
+      counter-reset: paso;
+    }
+
+    .paso {
+      counter-increment: paso;
+      padding-top: 1.25rem;
+      border-top: 4px solid var(--tinta);
+    }
+
+    .paso::before {
+      content: "0" counter(paso);
+      display: block;
+      color: var(--azul);
+      font-family: var(--display);
+      font-size: 2.75rem;
+      font-weight: 800;
+      line-height: 1;
+    }
+
+    .paso h3 { margin-top: 0.75rem; font-size: 1.6rem; }
+    .paso p { margin-top: 0.5rem; max-width: 36ch; }
+
+    /* Contratación pública */
+    .contratacion {
+      background: var(--azul);
+      color: #ffffff;
+    }
+
+    .contratacion-in {
+      display: grid;
+      grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+      align-items: center;
+      gap: 2rem clamp(2rem, 6vw, 5rem);
+    }
+
+    .cifra {
+      color: #ffffff;
+      font-family: var(--display);
+      font-size: clamp(5rem, 12vw, 8.5rem);
+      font-weight: 800;
+      line-height: 0.9;
+    }
+
+    .cifra-texto {
+      display: block;
+      margin-top: 0.75rem;
+      font-family: var(--cuerpo);
+      font-size: 1.2rem;
+      font-weight: 600;
+      line-height: 1.35;
+    }
+
+    .contratacion h2 { color: #ffffff; font-size: clamp(2rem, 3.6vw, 2.75rem); font-weight: 800; }
+    .contratacion-texto p { max-width: 56ch; margin-top: 1rem; font-size: 1.125rem; }
+    .contratacion a { color: #ffffff; font-weight: 600; }
+
+    /* Contacto */
+    .contacto-in {
+      display: grid;
+      grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+      gap: 2.5rem clamp(2rem, 6vw, 5rem);
+    }
+
+    .contacto h2 { font-size: clamp(2.1rem, 4vw, 3rem); font-weight: 800; }
+    .contacto-in > div > p { max-width: 44ch; margin-top: 1rem; font-size: 1.15rem; }
+
+    .datos { margin: 0; border-top: 4px solid var(--tinta); }
+
+    .datos div {
+      display: grid;
+      grid-template-columns: 7rem minmax(0, 1fr);
+      gap: 1rem;
+      padding: 0.95rem 0;
+      border-bottom: 1px solid var(--linea);
+    }
+
+    .datos dt { color: var(--gris); font-weight: 500; }
+    .datos dd { margin: 0; color: var(--tinta); font-weight: 600; }
+    .datos dd a { color: var(--azul); }
+    .datos .mapa { display: inline-block; margin-top: 0.2rem; font-weight: 500; }
+
+    /* Pie */
+    .pie {
+      padding-block: 1.75rem 2.25rem;
+      border-top: 1px solid var(--linea);
+      color: var(--gris);
+      font-size: 0.9375rem;
+    }
+
+    .pie-in {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem 2rem;
+    }
+
+    /* Pantallas medianas y pequeñas */
+    @media (max-width: 980px) {
+      .menu { display: none; }
+      .top .btn { margin-left: auto; }
+      .hero-in, .head, .contratacion-in, .contacto-in { grid-template-columns: minmax(0, 1fr); }
+      .placas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 640px) {
+      .logo img { height: 50px; }
+      .top .btn { padding: 0.7rem 0.9rem; font-size: 0.95rem; }
+      .placas, .pasos { grid-template-columns: minmax(0, 1fr); }
+      .datos div { grid-template-columns: minmax(0, 1fr); gap: 0.1rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="franja" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="logo" href="#inicio"><img src="data:image/webp;base64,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" width="178" height="97" alt="SISOMA Ingeniería S.A.S., una opción integral"></a>
+      <nav class="menu" aria-label="Secciones">
+        <a href="#servicios">Servicios</a>
+        <a href="#proceso">Cómo trabajamos</a>
+        <a href="#contratacion">Contratación pública</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a class="btn btn-amarillo" href="#contacto">Solicitar cotización</a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero" aria-labelledby="hero-t">
+      <div class="wrap hero-in">
+        <div>
+          <h1 id="hero-t">Una opción integral para sus proyectos de ingeniería.</h1>
+          <p class="lead">Planeamos, ejecutamos y monitoreamos proyectos eléctricos, de energía solar, de seguridad electrónica y de seguridad industrial para empresas y entidades públicas del Valle del Cauca.</p>
+          <div class="actions">
+            <a class="btn btn-azul" href="mailto:contactosisoma@gmail.com?subject=Solicitud%20de%20cotizaci%C3%B3n">Solicitar una cotización</a>
+            <a class="btn btn-linea" href="tel:+573175052418">Llamar al 317 505 2418</a>
+          </div>
+        </div>
+        <aside class="ficha" aria-labelledby="ficha-t">
+          <h2 id="ficha-t">Ficha de la empresa</h2>
+          <dl>
+            <div><dt>Razón social</dt><dd>Seguridad Industrial, Salud Ocupacional y Medio Ambiente Ingeniería S.A.S.</dd></div>
+            <div><dt>NIT</dt><dd>900.203.234-3</dd></div>
+            <div><dt>Sede</dt><dd>Tuluá, Valle del Cauca</dd></div>
+            <div><dt>Tamaño</dt><dd>Mipyme inscrita en el RUP</dd></div>
+            <div><dt>Contratación pública</dt><dd>Más de 10 procesos adjudicados</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="servicios" aria-labelledby="servicios-t">
+      <div class="wrap">
+        <div class="head">
+          <h2 id="servicios-t">Servicios</h2>
+          <p>Un solo contratista para la parte eléctrica, la energía, la seguridad y la gestión de riesgos de su proyecto.</p>
+        </div>
+        <ul class="placas">
+          <li class="placa placa-amarillo">
+            <span class="picto" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M28 3 11 27h11l-3 18 18-25H26l2-17z" fill="currentColor"/></svg></span>
+            <h3>Instalaciones eléctricas</h3>
+            <p>Acometidas de 220 y 440 VAC, instalaciones eléctricas residenciales y diseño e instalación de mallas de puesta a tierra.</p>
+          </li>
+          <li class="placa placa-verde">
+            <span class="picto" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><circle cx="14" cy="13" r="5"/><path d="M14 3v2M14 21v2M4 13h2M22 13h2M7 6l1.5 1.5M19.5 18.5 21 20M7 20l1.5-1.5M19.5 7.5 21 6"/><path d="M10 42 16 27h26l-6 15H10zM24 27l-4 15M33 27l-4 15M13 35h26"/></svg></span>
+            <h3>Energía solar fotovoltaica</h3>
+            <p>Instalación de sistemas de energía solar fotovoltaica para que su proyecto genere su propia electricidad.</p>
+          </li>
+          <li class="placa placa-azul">
+            <span class="picto" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M8 12h26l6 6v7H8z"/><circle cx="31" cy="18.5" r="2" fill="currentColor" stroke="none"/><path d="M20 25v9H9M5 29v10"/></svg></span>
+            <h3>Seguridad electrónica</h3>
+            <p>Planeación, instalación y monitoreo de sistemas de seguridad, como CCTV y alarmas, en proyectos de infraestructura.</p>
+          </li>
+          <li class="placa placa-azul">
+            <span class="picto" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M6 22 24 8l18 14v19H6z"/><circle cx="24" cy="29" r="4.5"/><path d="M24 20.5v2.5M24 35v2.5M15.5 29H18M30 29h2.5M18 23l1.8 1.8M28.2 33.2 30 35M18 35l1.8-1.8M28.2 24.8 30 23"/></svg></span>
+            <h3>Automatización y domótica</h3>
+            <p>Automatización de invernaderos y control inteligente de viviendas y edificaciones.</p>
+          </li>
+          <li class="placa placa-verde">
+            <span class="picto" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M10 31a14 14 0 0 1 28 0"/><path d="M5 31h38v5H5z"/><path d="M20 18.5V13h8v5.5"/></svg></span>
+            <h3>Seguridad industrial y salud ocupacional</h3>
+            <p>La seguridad industrial, la salud ocupacional y el medio ambiente están en el nombre de la empresa y en cada obra que ejecutamos.</p>
+          </li>
+          <li class="placa placa-amarillo">
+            <span class="picto" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M15 43V7M7 10h35M15 10l-6 6M36 10v12M33 25a3 3 0 1 0 6 0v-3M8 43h14M15 18l6-8M15 26l6-8"/></svg></span>
+            <h3>Proyectos de infraestructura</h3>
+            <p>Ejecución de obras con seguimiento digital del avance en cada etapa.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section proceso" id="proceso" aria-labelledby="proceso-t">
+      <div class="wrap">
+        <div class="head">
+          <h2 id="proceso-t">Cómo trabajamos</h2>
+          <p>Tres etapas claras, de la primera conversación a la entrega del sistema funcionando.</p>
+        </div>
+        <ol class="pasos">
+          <li class="paso">
+            <h3>Planeación</h3>
+            <p>Definimos con usted el alcance, los costos y los tiempos del proyecto.</p>
+          </li>
+          <li class="paso">
+            <h3>Ejecución</h3>
+            <p>Realizamos la obra conforme a las normas técnicas y a los procedimientos de seguridad.</p>
+          </li>
+          <li class="paso">
+            <h3>Monitoreo</h3>
+            <p>Seguimos el avance con herramientas digitales propias y verificamos que cada sistema funcione.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section contratacion" id="contratacion" aria-labelledby="contratacion-t">
+      <div class="wrap contratacion-in">
+        <p class="cifra">+10<span class="cifra-texto">procesos de contratación pública adjudicados</span></p>
+        <div class="contratacion-texto">
+          <h2 id="contratacion-t">Contratación pública</h2>
+          <p>Somos una Mipyme inscrita en el Registro Único de Proponentes (RUP). Preparamos cada propuesta con análisis de datos para cumplir los requisitos y presentar una oferta competitiva.</p>
+          <p><a href="mailto:contactosisoma@gmail.com?subject=Proceso%20de%20contrataci%C3%B3n">Escríbanos si su entidad tiene un proceso abierto</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contacto" id="contacto" aria-labelledby="contacto-t">
+      <div class="wrap contacto-in">
+        <div>
+          <h2 id="contacto-t">Hablemos de su proyecto</h2>
+          <p>Cuéntenos qué necesita y le enviamos una cotización.</p>
+          <div class="actions">
+            <a class="btn btn-azul" href="mailto:contactosisoma@gmail.com?subject=Solicitud%20de%20cotizaci%C3%B3n">Escribir un correo</a>
+            <a class="btn btn-linea" href="tel:+573175052418">Llamar</a>
+          </div>
+        </div>
+        <dl class="datos">
+          <div><dt>Teléfono</dt><dd><a href="tel:+573175052418">317 505 2418</a></dd></div>
+          <div><dt>Correo</dt><dd><a href="mailto:contactosisoma@gmail.com">contactosisoma@gmail.com</a></dd></div>
+          <div><dt>Dirección</dt><dd>Calle 26E N.° 14-18, Tuluá, Valle del Cauca<br><a class="mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Calle%2026E%2014-18%20Tulu%C3%A1%20Valle%20del%20Cauca">Ver en el mapa</a></dd></div>
+          <div><dt>NIT</dt><dd>900.203.234-3</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="wrap pie-in">
+      <p>© 2026 Seguridad Industrial, Salud Ocupacional y Medio Ambiente Ingeniería S.A.S.</p>
+      <p>Sitio desarrollado por <a href="https://juan-felipe-gomez.vercel.app/">Juan Felipe Gómez Castillo</a></p>
+    </div>
+  </footer>
+</body>
+</html>
