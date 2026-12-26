@@ -191,7 +191,7 @@ pre {
 
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  grid-template-columns: minmax(0, 4.6fr) minmax(0, 7.4fr);
   align-items: start;
   gap: clamp(2rem, 5vw, 4.5rem);
   padding-top: clamp(2.5rem, 6vw, 5rem);
@@ -931,6 +931,17 @@ pre {
 }
 
 /* ---------- Pantallas medianas y pequeñas ---------- */
+
+@media (min-width: 1021px) and (max-width: 1280px) {
+  .code {
+    font-size: 0.8125rem;
+  }
+
+  .line::before {
+    width: 3.1rem;
+    padding-right: 0.9rem;
+  }
+}
 
 @media (max-width: 1020px) {
   .hero {
